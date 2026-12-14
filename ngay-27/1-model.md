@@ -4,28 +4,24 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Doanh nghiệp khách hàng ký hợp đồng năm theo số ghế (120.000đ/ghế/tháng, trung bình 40 ghế); người ký séc là lãnh đạo phòng ban hoặc phòng mua hàng.
+- Ai dùng: Nhân viên trong doanh nghiệp khách hàng (người tham gia họp, tạo và chia sẻ biên bản họp); người dùng không phải người trực tiếp ký séc.
+- Chạm người dùng cuối: Không có trung gian phân phối; Harbor Docs bán trực tiếp cho doanh nghiệp và nhân viên đăng nhập trực tiếp vào ứng dụng Harbor Docs dưới thương hiệu Harbor Docs.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2B
+- Câu chốt: Chúng tôi là B2B vì tiền đến từ hợp đồng năm do doanh nghiệp ký trực tiếp theo số ghế, người dùng hằng tuần là nhân viên nội bộ của chính doanh nghiệp đó chứ không đi qua đối tác phân phối trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Chép **mọi** chỉ số trong slide "Bộ chỉ số B2B" (Slide 37) của deck Day 27.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Ký xong bao nhiêu ngày thì khách thấy kết quả đo được (Time-to-first-value) | Chưa đo được, làm được trong 2 tuần | Cần chuẩn hoá sự kiện "biên bản họp thật được chia sẻ" trong log ứng dụng và nối ngày ký hợp đồng từ CRM với ngày đạt mốc 10 biên bản thật |
+| Tổng cơ hội đang có ÷ chỉ tiêu doanh thu quý | Đo được hôm nay | Nằm ở báo cáo pipeline trên CRM chia cho bảng chỉ tiêu doanh thu quý của đội bán hàng |
+| % hợp đồng chết ở khâu duyệt an toàn, phòng mua hàng | Đo được hôm nay | Nằm ở trường lý do đóng thất bại (Closed-Lost reason: IT Security / Procurement) trên CRM |
+| % khách chạy thử rồi ký thật | Đo được hôm nay | Nằm ở báo cáo chuyển đổi giai đoạn Pilot → Closed-Won trên CRM |
+| % người được cấp tài khoản thật sự dùng | Chưa đo được, làm được trong 2 tuần | Hiện mới đếm lượt đăng nhập; cần gắn sự kiện phân biệt mở app với tạo/chỉnh sửa/chia sẻ biên bản họp thật trong chu kỳ 14 ngày |
+| Một khách chiếm bao nhiêu % doanh thu | Đo được hôm nay | Nằm ở sổ hợp đồng năm và báo cáo doanh thu theo từng khách hàng của bộ phận kế toán / CRM |
