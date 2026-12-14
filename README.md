@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Thời gian tới giá trị đầu tiên (TTFV) hiện đang 41 ngày (trung vị P1–P5; P5 đã lên 67 ngày, P6 đã 46 ngày chưa xong), màu VÀNG.
+- Luật chạy đầu tiên: Luật 2 ⏹, vì tỷ lệ hợp đồng rớt ở khâu duyệt an toàn và mua hàng (L2) trong Khối 2 đang là 28,6% (2/7 cơ hội), vượt ngưỡng ĐỎ > 20% và đã đủ cỡ mẫu ≥ 5 cơ hội.
+- Tôi sẽ KHÔNG: Không giảm giá hợp đồng hay chiết khấu để cứu deal đang tắc, vì hợp đồng chết ở khâu duyệt bảo mật chứ không chết vì giá.
